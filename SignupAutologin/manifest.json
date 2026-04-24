@@ -1,0 +1,7 @@
+{
+    "icon": "icon.svg",
+    "id": "SignupAutologin",
+    "name": "Signup Auto Login",
+    "description": "Automatically logs in users after signup and fixes redirect issues",
+    "version": "1.0.0"
+}
